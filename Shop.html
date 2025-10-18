@@ -1,0 +1,100 @@
+<!-- shop.html -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rottana Store</title>
+<style>
+:root{
+  --bg:#0f1724;
+  --card:#0b1220;
+  --muted:#94a3b8;
+  --accent:#7c3aed;
+  --accent-2:#06b6d4;
+  --glass:rgba(255,255,255,0.03);
+  --radius:14px;
+  font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:#e6eef8;padding:32px 20px;font-size:16px;display:flex;justify-content:center;}
+.container{width:100%;max-width:1200px}
+header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+.brand{display:flex;align-items:center;gap:14px;color:inherit} .logo{height:52px;width:52px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;color:white;box-shadow:0 6px 18px rgba(10,10,10,0.6)}
+nav{display:flex;gap:14px;align-items:center}
+nav a{color:var(--muted);padding:8px 10px;border-radius:10px;text-decoration:none}
+nav a:hover{color:#fff;background:var(--glass)}
+.cta{display:inline-block;background:linear-gradient(90deg,var(--accent),var(--accent-2));color:white;padding:12px 18px;border-radius:12px;font-weight:600;text-decoration:none}
+.products-wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{background:var(--card);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:12px;min-height:360px;position:relative}
+.thumb{height:170px;border-radius:10px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#081225}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.specs{display:flex;gap:10px;flex-wrap:wrap}
+.spec{background:rgba(255,255,255,0.03);padding:6px 8px;border-radius:8px;font-size:13px;color:var(--muted)}
+.price-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.price{font-size:18px;font-weight:700}
+.old{color:var(--muted);text-decoration:line-through;font-size:13px}
+.badge{position:absolute;top:12px;left:12px;background:var(--accent);color:white;padding:6px 10px;border-radius:10px;font-size:13px;font-weight:600}
+.rating{font-size:13px;color:#ffd166}
+.btn-buy{display:inline-block;padding:10px 12px;border-radius:10px;background:linear-gradient(90deg,var(--accent-2),var(--accent));color:#06111a;font-weight:600;text-align:center;text-decoration:none}
+.btn-back{display:inline-block;margin-bottom:18px;padding:10px 14px;border-radius:12px;border:1px solid rgba(255,255,255,0.1);color:var(--muted);font-weight:600;text-decoration:none}
+@media(max-width:980px){.products-wrap{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <a class="brand" href="index.html">
+    <div class="logo">RS</div>
+    <div><div style="font-weight:700">Rottana Store</div><div style="font-size:12px;color:var(--muted)">High-performance gaming laptops</div></div>
+  </a>
+  <nav>
+    <a href="Home page.html">Home</a>
+    <a class="cta" href="shop.html">Shop</a>
+    <a href="Deal page.html">Deals</a>
+    <a href="SPP page.html">Support</a>
+  </nav>
+</header>
+
+<a href="Laptop store Web.html" class="btn-back">← Back</a>
+
+<section class="products-wrap">
+
+<article class="card">
+<div class="badge">New</div>
+<div class="thumb"><img src="Rog scar.png" alt="Vortex X1"></div>
+<div><div style="font-weight:700">Asus Rog Scar18</div><div style="color:var(--muted);font-size:14px">RTX 4070 • 16GB RAM • 1TB SSD</div></div>
+<div class="specs"><div class="spec">15.6" 240Hz</div><div class="spec">RGB Keyboard</div><div class="spec">Cooling Boost</div></div>
+<div class="price-row"><div><div class="price">$1,499</div><div class="old">$1,699</div></div><div class="rating">★★★★★</div></div>
+<a class="btn-buy" href="Deal page.html">Buy Now</a>
+</article>
+
+<article class="card">
+<div class="badge">Hot</div>
+<div class="thumb"><img src="strix.png" alt="Phantom Gear Z3"></div>
+<div><div style="font-weight:700">Asus Rog Strix G18</div><div style="color:var(--muted);font-size:14px">RTX 4080 • 32GB RAM • 2TB SSD</div></div>
+<div class="specs"><div class="spec">17" 165Hz</div><div class="spec">Mechanical Keyboard</div><div class="spec">Dolby Atmos</div></div>
+<div class="price-row"><div><div class="price">$2,299</div></div><div class="rating">★★★★☆</div></div>
+<a class="btn-buy" href="Deal page.html">Buy Now</a>
+</article>
+
+<article class="card">
+<div class="thumb"><img src="alienware.png" alt="NovaStrike R9"></div>
+<div><div style="font-weight:700">Dell Alienware </div><div style="color:var(--muted);font-size:14px">RTX 4060 • 16GB RAM • 1TB SSD</div></div>
+<div class="specs"><div class="spec">16" 165Hz</div><div class="spec">Slim Bezel</div><div class="spec">RGB Keyboard</div></div>
+<div class="price-row"><div><div class="price">$1,299</div><div class="old">$1,499</div></div><div class="rating">★★★★☆</div></div>
+<a class="btn-buy" href="Deal page.html">Buy Now</a>
+</article>
+
+<article class="card">
+<div class="badge">Limited</div>
+<div class="thumb"><img src="MSI raider.jpg" alt="ShadowBlade V7"></div>
+<div><div style="font-weight:700">MSI Raider</div><div style="color:var(--muted);font-size:14px">RTX 4070 • 32GB RAM • 1TB SSD</div></div>
+<div class="specs"><div class="spec">15.6" 240Hz</div><div class="spec">Cooling Boost</div><div class="spec">RGB Lighting</div></div>
+<div class="price-row"><div><div class="price">$1,799</div></div><div class="rating">★★★★★</div></div>
+<a class="btn-buy" href="Deal page.html">Buy Now</a>
+</article>
+
+</section>
+</div>
+</body>
+</html>
